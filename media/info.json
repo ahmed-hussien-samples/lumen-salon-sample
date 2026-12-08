@@ -1,0 +1,18 @@
+{
+  "title_en": "Lumen Salon",
+  "title_ar": "صالون لومن",
+  "summary_en": "Salon site with a service price list, six service pages, team, gallery and a booking form, in English and Arabic.",
+  "summary_ar": "موقع صالون بقائمة أسعار الخدمات وست صفحات خدمات وفريق ومعرض صور ونموذج حجز، بالإنجليزي والعربي.",
+  "technologies": [
+    "Next.js 16 (App Router, Turbopack)",
+    "React 19",
+    "TypeScript",
+    "Hand-written CSS design system"
+  ],
+  "live_url": "https://lumen-salon.surge.sh/en/",
+  "cover": "media/cover.jpg",
+  "date": "2026-12",
+  "description_en": "A salon website built around a price list rather than a card grid: services separated by rules, six service pages, a team page, a gallery and a booking form. Navigation is split around a centred wordmark, with an asymmetric hero and a floating booking card. English and Arabic routes with right-to-left support. Salon, stylists, prices and reviews are placeholder content.",
+  "description_ar": "موقع صالون مبني على قائمة أسعار مش شبكة كروت: خدمات مفصولة بخطوط، وست صفحات خدمات، وصفحة فريق، ومعرض صور، ونموذج حجز. التنقل مقسوم حوالين الشعار في النص، مع هيرو غير متماثل وكارت حجز عائم. مسارات إنجليزي وعربي بدعم الاتجاه من اليمين للشمال. الصالون والستايلست والأسعار والتقييمات محتوى مؤقت.",
+  "repository": "https://github.com/ahmed-hussien-samples/lumen-salon-sample"
+}
